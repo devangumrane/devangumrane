@@ -160,7 +160,7 @@ Check out my [portfolio](https://devang-umrane-portfolio.vercel.app/) for comple
 
 ## 💼 Professional Experience
 
-**Backend Developer Intern @ Altwise Pvt. Ltd.** *(May 2025 – Present)*
+**Backend Developer Intern @ Altwise Pvt. Ltd.** *(Feb 2025 – Present)*
 - Developing RESTful APIs with Node.js and Express for internal web applications
 - Designing optimized MongoDB schemas with strategic indexing
 - Implementing JWT-based authentication and RBAC for secure user management
